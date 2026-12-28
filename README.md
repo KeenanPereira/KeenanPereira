@@ -1,16 +1,20 @@
-# Data Analysis, AI, and Machine Learning
-Welcome to my repository focused on Data Analysis, Artificial Intelligence (AI), and Machine Learning (ML)! 
+## My portfolio: [www.keenan-pereira.in](https://www.keenan-pereira.in)
 
-## About Me
-I am passionate about solving real-world problems through data and technology. Having a strong foundation in Artificial Intelligence and Machine Learning, I am committed to finding out how AI can transform industries and improve lives. Currently, I'm honing my skills as a Data Analyst, studying the evolving landscape of AI to contribute toward an innovative and sustainable future.
+I build AI tools and automations for sales and marketing. AI Martech Engineer at AHA Smart Homes, Mumbai. BSc (Hons) in AI and Machine Learning, 2026.
 
-## Repository Contents
-Here's what you can find in this repository:
+### Work at AHA Smart Homes
 
-- **Notebooks**: Jupyter notebooks where I experiment with various datasets, implement  algorithms from scratch, and utilize popular libraries for practical implementations.
-- **Code Snippets**: This section includes code snippets and scripts related to data preprocessing, feature selection, model training, and evaluation. 
-- **Visualizations**: Visual representations of data, model outputs, and insights gained during the learning process. A picture is worth a thousand words, after all!
+- **[Lead scoring](https://www.keenan-pereira.in/work/lead-scoring/):** scores every new lead A to D and re-learns every week.
+- **[CRM automations](https://www.keenan-pereira.in/work/zoho-crm/):** a new lead reaches the sales team in under 5 seconds.
+- **[Growth dashboard](https://www.keenan-pereira.in/work/consultant-dashboard/):** sales and ad data in one place, with who to call first.
 
-## Get in Touch
-I'm excited to connect with fellow learners, data enthusiasts, and professionals in the field. If you have any suggestions, insights, or just want to say hi, feel free to reach out to me(www.linkedin.com/in/keenan-pereira-15823824b).
+### Personal projects, December 2026
 
+- **[RBI compliance desk](https://github.com/KeenanPereira/ask-the-rbi):** answers questions from 174 RBI and SEBI circulars and cites the one it used.
+- **[Support reply drafter](https://github.com/KeenanPereira/support-reply-drafter):** drafts customer replies from help articles, for a person to approve.
+- **[Cheaper AI routing](https://github.com/KeenanPereira/llm-cost-cascade):** a small classifier settles 88% of bank queries, so only the unsure ones reach an LLM.
+- **[GST invoice checker](https://github.com/KeenanPereira/gst-invoice-checker):** reads Indian GST invoices and passes or holds each one, with the reason.
+
+All four are built with Claude Code. Each one's page has its test results and limits.
+
+[LinkedIn](https://www.linkedin.com/in/keenan-pereira20/)
